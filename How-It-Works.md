@@ -21,8 +21,6 @@ This stage consists of 3 steps:
 ### Why not all distance measures are supported
 This limitation is caused by the step 2 described above. It determines whether a point lies close to the bounds by simply comparing its coordinates with coordinates of the bounding box and checking whether difference is less than _epsilon_ . It works for Euclidean and Manhattan distance measures but doesn't work for others. I will try to fix it later.
 
-**TODO: insert picture**
-
 ## Clustering
 After the data set is partitioned and neighbors of each point are counted, it is possible to run clustering algorithm in each partition independently. Each partition is processed with the algorithm very similar to the [original DBSCAN algorithm](http://en.wikipedia.org/wiki/DBSCAN) with the exception that number of neighbors of each point is already known.
 
