@@ -4,7 +4,7 @@ Spark DBSCAN comes with two simple tools which may help you choose these paramet
 
 ## Estimating distance to the nearest neighbor
 
-This feature is implemented in a class named DistanceToNearestNeighborDriver . This is a driver program which you can submit to a Spark cluster. It calculates distance from each point to its nearest neighbor **within the same partition**, so, for a small fraction of points this distance will not be accurate. However, this inaccuracy doesn't affect the overall distribution of distances too much.
+This feature is implemented in a class named DistanceToNearestNeighborDriver. This is a driver program which you can submit to a Spark cluster ( [Learn how to run it](Using-Spark-DBSCAN-as-a-standalone-application#calculating-distance-to-the-nearest-neighbor) ) . It calculates distance from each point to its nearest neighbor **within the same partition**, so, for a small fraction of points this distance will not be accurate. However, this inaccuracy doesn't affect the overall distribution of distances too much.
 
 DistanceToNearestNeighborDriver produces a histogram which may look like this:
 
@@ -14,7 +14,7 @@ It indicates that the vast majority of points lie within 21.7027 units from thei
 
 ## Counting point's neighbors
 
-After you have chosen the value for _epsilon_ , you may wonder how many points lie within each point's epsilon-neighborhood. That's where another tool named NumberOfPointsWithinDistanceDriver comes into play. It is also a driver program which counts each point's neighbors and builds a histogram which may look like this:
+After you have chosen the value for _epsilon_ , you may wonder how many points lie within each point's epsilon-neighborhood. That's where another tool named NumberOfPointsWithinDistanceDriver comes into play ( [Learn how to run it](Using-Spark-DBSCAN-as-a-standalone-application#counting-neighbors-of-each-point) ) . It is also a driver program which counts each point's neighbors and builds a histogram which may look like this:
 
 ![Distribution of distances to the number of neighbors](https://github.com/alitouka/spark_dbscan/raw/master/wiki/img/eps_22.png)
 
