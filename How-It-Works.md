@@ -7,7 +7,7 @@ Density-based partitions may look like this:
 
 ![Density-based partitioning of a dataset](https://github.com/alitouka/spark_dbscan/raw/master/wiki/img/density_partitions.png)
 
-More details about the partitioning algorithm are available [here](Density-based-partitioning:-details)
+More details about the partitioning algorithm are available [here](Density-based-partitioning)
 
 ## Counting neighbors of each point
 Neighbors of each point are counted before clustering algorithm starts. It allows the algorithm to process each point correctly, even if its neighbors reside in different partitions.
