@@ -1,6 +1,6 @@
 You can use Spark DBSCAN in your own application. To do that, please add the following dependency information to your build.sbt file:
 
-    libraryDependencies += "org.alitouka" % "spark_dbscan_2.10" % "0.0.1"
+    libraryDependencies += "org.alitouka" % "spark_dbscan_2.10" % "0.0.2"
     
     resolvers += "Aliaksei Litouka's repository" at "http://alitouka-public.s3-website-us-east-1.amazonaws.com/"
 
