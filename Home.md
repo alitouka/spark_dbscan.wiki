@@ -14,7 +14,7 @@ Learn more about:
 * [How to include it in your application](Including-Spark-DBSCAN-in-your-application)
 
 ## Performance
-![Performance chart](https://github.com/alitouka/spark_dbscan/raw/master/wiki/img/performance_chart.png)
+![Performance chart](https://github.com/alitouka/spark_dbscan/raw/master/wiki/img/performance_chart_0_0_2.png)
 
 ## Contact me
 Any questions, comments, suggestions as well as criticism are welcome! You can contact me by:
