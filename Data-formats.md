@@ -34,7 +34,7 @@ Output data is also stored in CSV format. Each row of the output file contains c
     
 This example contains two noise points and 8 points assigned to a cluster with ID 3181710.
 
-A larger example (1 million `clustered` points) is available [here](https://s3.amazonaws.com/alitouka-public/spark_dbscan/test_data/examples/clustered_points.csv).
+A larger example (1 million of _clustered_ points) is available [here](https://s3.amazonaws.com/alitouka-public/spark_dbscan/test_data/examples/clustered_points.csv).
 
 ## What if my data format is not supported?
 You have to create an application which implements [this workflow](https://github.com/alitouka/spark_dbscan/wiki/Including-Spark-DBSCAN-in-your-application). You also have to implement 2 functions:
