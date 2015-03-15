@@ -16,6 +16,8 @@ Spark DBSCAN reads and writes data in CSV format. Each row of an input CSV file 
 
 This example consists of 2-dimensional points but it doesn't mean that Spark DBSCAN is limited to 2 dimensions. **You can use as many dimensions as you need**, but, of course, each point in the dataset must have the same number of coordinates.
 
+A larger example (1 million of points) is available [here](https://s3.amazonaws.com/alitouka-public/spark_dbscan/test_data/examples/9_1M.csv).
+
 ### Output
 Output data is also stored in CSV format. Each row of the output file contains coordinates of a point followed by a cluster ID. Cluster ID for noise points is always 0. The order of points in the output file is **different** from the order of points in the input file. Example:
 
@@ -32,6 +34,8 @@ Output data is also stored in CSV format. Each row of the output file contains c
     
 This example contains two noise points and 8 points assigned to a cluster with ID 3181710.
 
+A larger example (1 million `clustered` points) is available [here](https://s3.amazonaws.com/alitouka-public/spark_dbscan/test_data/examples/clustered_points.csv).
+
 ## What if my data format is not supported?
 You have to create an application which implements [this workflow](https://github.com/alitouka/spark_dbscan/wiki/Including-Spark-DBSCAN-in-your-application). You also have to implement 2 functions:
 
@@ -43,4 +47,3 @@ Use your custom functions instead of [IOHelper](https://github.com/alitouka/spar
     val data = IOHelper.readDataset(sc, "/path/to/my/data.csv")
 
     IOHelper.saveClusteringResult(model, "/path/to/output/folder")
-
